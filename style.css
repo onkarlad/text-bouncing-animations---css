@@ -1,0 +1,74 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #125172;
+}
+
+span{
+    position: relative;
+    top: 20px;
+    color: white;
+    font-size: 50px;
+    animation: animate 0.6s ease-in-out infinite alternate;
+    transition: 0.5s ease-in-out;
+    text-shadow:  0px 15px 10px black;
+}
+
+
+h1 span:nth-child(2)
+{
+    animation-delay: 0.1s;
+}
+
+h1 span:nth-child(3)
+{
+    animation-delay: 0.2s;
+}
+
+h1 span:nth-child(4)
+{
+    animation-delay: 0.3s;
+}
+
+h1 span:nth-child(5)
+{
+    animation-delay: 0.4s;
+}
+
+h1 span:nth-child(6)
+{
+    animation-delay: 0.5s;
+}
+
+h1 span:nth-child(7)
+{
+    animation-delay: 0.6s;
+}
+
+h1 span:nth-child(8)
+{
+    animation-delay: 0.7s;
+}
+
+h1 span:nth-child(9)
+{
+    animation-delay: 0.8s;
+}
+
+@keyframes animate{
+    100%{
+        text-shadow : 0px 5px 10px black;
+        top : -20px
+    }
+    
+}
